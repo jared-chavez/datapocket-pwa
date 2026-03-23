@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f6f7fb;
+  --foreground: #18181b;
 }
 
 @theme inline {
@@ -14,13 +14,31 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #09090b;
+    --foreground: #f4f4f5;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  background-image:
+    radial-gradient(circle at 20% -10%, rgb(24 24 27 / 0.06), transparent 40%),
+    radial-gradient(circle at 90% 10%, rgb(63 63 70 / 0.05), transparent 36%);
+}
+
+.surface-card {
+  border: 1px solid rgb(228 228 231 / 0.8);
+  background: rgb(255 255 255 / 0.85);
+  border-radius: 0.9rem;
+  box-shadow: 0 8px 28px -18px rgb(24 24 27 / 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  .surface-card {
+    border-color: rgb(39 39 42 / 0.9);
+    background: rgb(10 10 10 / 0.82);
+    box-shadow: 0 12px 36px -24px rgb(0 0 0 / 0.8);
+  }
 }

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "iris",
+    "title": "Iris (Plotly)",
+    "description": "Clásico multivariado: largo y ancho de sépalos/pétalos por especie.",
+    "sourceUrl": "https://raw.githubusercontent.com/plotly/datasets/master/iris.csv"
+  },
+  {
+    "id": "us-agencies",
+    "title": "Agencias federales EE.UU. (2011)",
+    "description": "Dataset liviano: agencia, subagencia y montos.",
+    "sourceUrl": "https://raw.githubusercontent.com/plotly/datasets/master/2011_us_agencies.csv"
+  },
+  {
+    "id": "local-wine",
+    "title": "Wine quality (muestra local)",
+    "description": "Archivo pequeño servido desde esta app (útil sin red una vez cacheado).",
+    "sourceUrl": "/samples/wine-sample.csv"
+  }
+]
